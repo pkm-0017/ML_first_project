@@ -1,0 +1,94 @@
+[
+  {
+    "id": "TKT-1001",
+    "title": "Cannot access production database",
+    "description": "I am getting an access denied error when trying to connect to the prod DB.",
+    "status": "Closed",
+    "createdAt": "2026-06-23T10:00:00Z",
+    "agent": "Current Agent",
+    "resolutionTime": 120,
+    "fullName": "Current User",
+    "email": "user@ticketsys.com"
+  },
+  {
+    "id": "TKT-1002",
+    "title": "Login page is loading slowly",
+    "description": "The login page takes over 10 seconds to load in Chrome.",
+    "status": "In Progress",
+    "createdAt": "2026-06-22T14:30:00Z",
+    "agent": "Alice Smith",
+    "fullName": "Demo User",
+    "email": "demo@test.com"
+  },
+  {
+    "id": "TKT-1003",
+    "title": "Update user profile picture failing",
+    "description": "Getting a 500 internal server error when uploading a PNG.",
+    "status": "Closed",
+    "createdAt": "2026-06-21T09:15:00Z",
+    "agent": "Bob Jones",
+    "resolutionTime": 45,
+    "fullName": "Test User",
+    "email": "test@user.com"
+  },
+  {
+    "id": "TKT-1004",
+    "title": "testing 1",
+    "description": "failure",
+    "fullName": "Demo User",
+    "email": "user@ticketsys.com",
+    "mobile": "55889975",
+    "status": "Closed",
+    "createdAt": "2026-06-29T03:38:34.813Z",
+    "agent": "Current Agent",
+    "resolutionTime": 16
+  },
+  {
+    "id": "TKT-1005",
+    "title": "test 2",
+    "description": "...",
+    "fullName": "PS ",
+    "email": "proxypratyush@gmail.com",
+    "mobile": "4755965525625",
+    "status": "Open",
+    "createdAt": "2026-06-29T03:53:27.317Z",
+    "agent": null,
+    "resolutionTime": null
+  },
+  {
+    "id": "TKT-1006",
+    "title": "psh test 1",
+    "description": "...",
+    "fullName": "Demo User",
+    "email": "user@ticketsys.com",
+    "mobile": "4454576834",
+    "status": "Open",
+    "createdAt": "2026-06-29T06:32:22.956Z",
+    "agent": null,
+    "resolutionTime": null
+  },
+  {
+    "id": "TKT-1007",
+    "title": "test22",
+    "description": "..",
+    "fullName": "Demo User",
+    "email": "user@ticketsys.com",
+    "mobile": "48446598",
+    "status": "Closed",
+    "createdAt": "2026-06-30T06:53:37.107Z",
+    "agent": "Current Agent",
+    "resolutionTime": 15
+  },
+  {
+    "id": "TKT-1008",
+    "title": "ERROR",
+    "description": "121",
+    "fullName": "Demo User",
+    "email": "user@ticketsys.com",
+    "mobile": "444884",
+    "status": "Open",
+    "createdAt": "2026-06-30T07:50:18.639Z",
+    "agent": null,
+    "resolutionTime": null
+  }
+]

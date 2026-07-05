@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-376a569b-d198-4f81-b145-13a7b15b1669.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 9001e69e-b3d8-4224-9b89-bb68a61e241b"
+  },
+  "pid": 42628,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1780586599191,
+  "workspaceFolders": [
+    "c:\\Users\\KIIT\\OneDrive\\Documents\\java_new"
+  ],
+  "isTrusted": true
+}
